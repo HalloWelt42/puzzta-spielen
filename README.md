@@ -4,7 +4,7 @@ Puzzeln im Browser, ohne Anmeldung und ohne Installation: **[Jetzt spielen](http
 
 ![Puzzta](bilder/spiel.png)
 
-- 15 Motive mit etwa 50 bis 1000 Teilen
+- 129 Motive in sechs Themen mit etwa 50 bis 1000 Teilen
 - Läuft am Computer, auf dem Tablet und am Telefon
 - Spielen auf zwei Bildschirmen: Der Kasten bekommt ein eigenes Fenster, die Teile ziehst du einfach hinüber
 - Eine animierte Anleitung zeigt, wie es geht
