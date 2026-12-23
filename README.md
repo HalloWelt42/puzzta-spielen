@@ -8,7 +8,7 @@ Puzzeln im Browser, ohne Anmeldung und ohne Installation: **[Jetzt spielen](http
 - Läuft am Computer, auf dem Tablet und am Telefon
 - Spielen auf zwei Bildschirmen: Der Kasten bekommt ein eigenes Fenster, die Teile ziehst du einfach hinüber
 - Eine animierte Anleitung zeigt, wie es geht
-- Lässt sich als App installieren und läuft dann auch ohne Netz, mit allen Motiven, die du schon angesehen hast
+- Lässt sich als App installieren und läuft dann auch ohne Netz, deine begonnenen Runden sind immer dabei
 
 Der Spielstand liegt nur in deinem Browser.
 
