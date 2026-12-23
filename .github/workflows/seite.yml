@@ -1,0 +1,39 @@
+# Seite auf GitHub Pages: liefert docs/ aus und schreibt die Zahl der Sterne dazu
+name: Seite
+
+on:
+  push:
+    branches: [main]
+  # täglich, damit die Zahl der Sterne stimmt
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  ausliefern:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      # ohne Antwort fehlt auf der Seite nur die Zahl
+      - run: |
+          mkdir -p docs/daten
+          gh api "repos/$GITHUB_REPOSITORY" --jq '{sterne: .stargazers_count}' > docs/daten/sterne.json || rm -f docs/daten/sterne.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: pages
+        uses: actions/deploy-pages@v4

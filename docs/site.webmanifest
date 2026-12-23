@@ -1,6 +1,10 @@
 {
   "name": "Puzzta",
   "short_name": "Puzzta",
+  "description": "Puzzeln am Computer, Tablet und Telefon",
+  "lang": "de",
+  "categories": ["games"],
+  "scope": "./",
   "start_url": "./",
   "display": "standalone",
   "theme_color": "#17191b",
