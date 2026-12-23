@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Puzzta</title>
+    <!-- Der Webspace kennt /session/... nicht und liefert diese Seite. Sie öffnet das Spiel, das den
+         Pfad wieder in die Adresse setzt (umleitung in src/lib/stores/pfade.ts). -->
+    <script>
+      var m = location.pathname.match(/^(.*\/)(session\/[^/]+)\/?$/)
+      if (m) location.replace(m[1] + '?weg=' + encodeURIComponent('/' + m[2] + location.search))
+    </script>
+  </head>
+  <body>
+    <p>Diese Seite gibt es nicht.</p>
+  </body>
+</html>

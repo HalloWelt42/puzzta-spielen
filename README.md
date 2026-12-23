@@ -15,6 +15,8 @@ Der Spielstand liegt nur in deinem Browser.
 
 Der Ordner `docs/` enthält das fertige Spiel. Lege ihn auf einen beliebigen Webspace, mehr ist nicht nötig.
 
+Jede Runde hat ihre eigene Adresse (`.../session/...`). Damit sie sich auch neu laden lässt, sollte der Webspace für fehlende Seiten die mitgelieferte `404.html` zeigen.
+
 ## Lizenz
 
 **Nicht-kommerzielle Nutzung** - Siehe [LICENSE](LICENSE)
